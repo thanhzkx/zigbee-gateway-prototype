@@ -1,62 +1,50 @@
-# IoT Gateway with Zigbee & WiFi (ESP32)
 
-![Gateway Device](gateway.jpg)
+<h1 align="center">Zigbee Gateway Prototype</h1>
 
-## 📌 Description
-This project implements an IoT gateway on **ESP32** that bridges **Zigbee data** to a cloud API over **WiFi**.  
-It integrates **UART communication**, **HTTP POST**, and an **OLED display** for live status monitoring.  
-The gateway ensures reliable data transfer with LED indicators and supports multiple device IDs.
+<p align="center">
+  Wireless Communication, IoT Gateway and Embedded Systems
+</p>
 
-## ⚙️ Features
-- Collects data from Zigbee nodes via UART.
-- Sends data packets to a REST API server using HTTP POST/GET.
-- OLED screen displays **WiFi status, data status, and LED state**.
-- Auto reconnect for WiFi and OLED (hot-swap supported).
-- Timeout mechanism → switch to RED LED if no Zigbee signal is detected.
-- Supports multiple device serial numbers (`123, 124, 125`).
+<p align="center">
+  <img src="https://img.shields.io/badge/Zigbee-Wireless-EB0443?style=flat-square">
+  <img src="https://img.shields.io/badge/IoT-Gateway-007ACC?style=flat-square">
+  <img src="https://img.shields.io/badge/Embedded-Systems-15803D?style=flat-square">
+  <img src="https://img.shields.io/badge/HCMUT-Academic_Project-0055A4?style=flat-square">
+</p>
 
-## 🛠️ Hardware Requirements
-- **ESP32 module**  
-- **Zigbee module (UART interface)**  
-- **OLED display (I2C, 0x3C address)**  
-- **Power supply (USB 5V)**  
-- **LED indicators (Green & Red)**
+## Overview
 
+An embedded systems prototype focused on Zigbee wireless communication and IoT gateway development.
 
-## 🖥️ Software
-- **Programming language**: C++ (Arduino framework)  
-- **Libraries used**:  
-  - `WiFi.h`  
-  - `HTTPClient.h`  
-  - `Wire.h` (I2C for OLED)  
-  - `HardwareSerial.h`
+The project includes gateway implementation and prototype documentation.
 
-## 🔑 Key Functions
-- `initOLED()` → initialize OLED.  
-- `readUARTData()` → parse Zigbee data from UART.  
-- `sendHTTPPost()` → send collected data to API server.  
-- `updateOLEDStatus()` → update real-time display.  
-- **Timeout handler** → switch LED to RED if no Zigbee data in 10s.
-## 📡 API Endpoint
-http://116.118.44.82:8007/status
+## Key Features
 
-Data format (example):
+- Zigbee wireless communication
+- IoT gateway development
+- Embedded system prototyping
 
-Data format (example):
-SN123UA220IA05.0PA120UB221IB05.1PB122UC219IC05.2E04567P8
+## Hardware Design
 
-## ✅ Results & Evaluation
-- Successfully tested with **multiple Zigbee devices**.  
-- Real-time WiFi/OLED updates confirmed.  
-- Reliable data posting to server.  
+### Gateway Prototype
 
+![Gateway Prototype](assets/images/gateway.jpg)
 
-## 🚀 Future Work
-- Add **MQTT support** for more scalable IoT integration.  
-- Enclosure optimization and power efficiency improvement.  
+## Technologies
+
+| Technology | Purpose |
+| :--- | :--- |
+| Zigbee | Wireless communication |
+| IoT Gateway | Network integration |
+| Embedded Systems | Gateway implementation |
+
+## Project Files
+
+- `firmware/gatewayfull.txt` — Gateway source code
+- `assets/images/gateway.jpg` — Gateway prototype
 
 ---
-🔧 Developed as part of **Embedded Systems IoT Application Project** (2025).
 
-
-## 📡 API Endpoint
+<p align="center">
+  Nguyen Minh Thanh
+</p>
